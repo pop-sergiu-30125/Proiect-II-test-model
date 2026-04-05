@@ -1,0 +1,404 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\controllers\\facultycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\controllers\\facultycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\models\\faculty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\models\\faculty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\services\\facultyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\services\\facultyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\repositories\\facultyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\repositories\\facultyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\views\\faculty\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\views\\faculty\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\views\\faculty\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\views\\faculty\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|c:\\users\\sergiu\\desktop\\facultate\\an3s2\\ii\\proiect\\mysql testin purposes\\mysql testin purposes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3CCE8A4-E3D5-4867-8DF2-E7C10A00C6A0}|MySQL testin purposes\\MySQL testin purposes.csproj|solutionrelative:mysql testin purposes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Views\\User\\Create.cshtml",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\Views\\User\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Views\\User\\Create.cshtml",
+              "RelativeToolTip": "MySQL testin purposes\\Views\\User\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T06:43:52.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Controllers\\UserController.cs",
+              "RelativeToolTip": "MySQL testin purposes\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T06:32:42.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Models\\User.cs",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Models\\User.cs",
+              "RelativeToolTip": "MySQL testin purposes\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T12:59:02.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Faculty.cs",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Models\\Faculty.cs",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\Models\\Faculty.cs",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Models\\Faculty.cs",
+              "RelativeToolTip": "MySQL testin purposes\\Models\\Faculty.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T12:59:05.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MySQL testin purposes\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T12:59:35.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FacultyController.cs",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Controllers\\FacultyController.cs",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\Controllers\\FacultyController.cs",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Controllers\\FacultyController.cs",
+              "RelativeToolTip": "MySQL testin purposes\\Controllers\\FacultyController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T12:59:36.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Services\\UserService.cs",
+              "RelativeToolTip": "MySQL testin purposes\\Services\\UserService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T06:11:22.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "MySQL testin purposes\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T12:59:31.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FacultyService.cs",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Services\\FacultyService.cs",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\Services\\FacultyService.cs",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Services\\FacultyService.cs",
+              "RelativeToolTip": "MySQL testin purposes\\Services\\FacultyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T12:59:51.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "MySQL testin purposes\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T06:11:19.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FacultyRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Repositories\\FacultyRepository.cs",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\Repositories\\FacultyRepository.cs",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Repositories\\FacultyRepository.cs",
+              "RelativeToolTip": "MySQL testin purposes\\Repositories\\FacultyRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T12:59:49.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "MySQL testin purposes\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T12:59:07.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Views\\Faculty\\Create.cshtml",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\Views\\Faculty\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Views\\Faculty\\Create.cshtml",
+              "RelativeToolTip": "MySQL testin purposes\\Views\\Faculty\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T06:05:13.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Views\\Faculty\\Index.cshtml",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\Views\\Faculty\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Views\\Faculty\\Index.cshtml",
+              "RelativeToolTip": "MySQL testin purposes\\Views\\Faculty\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T06:05:12.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MySQL testin purposes\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T06:05:08.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "MySQL testin purposes\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T06:05:06.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MySQL testin purposes\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T06:05:03.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "MySQL testin purposes\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T06:05:01.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "MySQL testin purposes\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T06:04:59.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "MySQL testin purposes\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T06:04:56.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "MySQL testin purposes\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T06:04:54.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\appsettings.json",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\appsettings.json",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\appsettings.json",
+              "RelativeToolTip": "MySQL testin purposes\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-04T13:01:31.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Program.cs",
+              "RelativeDocumentMoniker": "MySQL testin purposes\\Program.cs",
+              "ToolTip": "C:\\Users\\Sergiu\\Desktop\\Facultate\\An3s2\\II\\Proiect\\MySQL testin purposes\\MySQL testin purposes\\Program.cs",
+              "RelativeToolTip": "MySQL testin purposes\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T12:58:06.121Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

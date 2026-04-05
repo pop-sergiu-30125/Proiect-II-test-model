@@ -1,0 +1,21 @@
+@model IEnumerable<MySQL_testin_purposes.Models.Faculty>
+
+<h2>Faculties</h2>
+<p><a asp-action="Create">Create New</a></p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Users Count</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model) {
+            <tr>
+                <td>@item.Name</td>
+                <td>@item.Users.Count</td>
+            </tr>
+        }
+    </tbody>
+</table>

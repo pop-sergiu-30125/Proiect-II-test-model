@@ -1,0 +1,33 @@
+@model IEnumerable<MySQL_testin_purposes.Models.User>
+
+<h2>Users</h2>
+<p><a asp-action="Create">Create New</a></p>
+
+<form asp-action="Index" method="get" class="mb-3">
+    <div class="input-group">
+        <input type="text" name="searchTerm" class="form-control" placeholder="Search by name or faculty..." value="@ViewData["CurrentFilter"]" />
+        <button type="submit" class="btn btn-outline-secondary">Search</button>
+        <a asp-action="Index" class="btn btn-outline-danger">Clear</a>
+    </div>
+</form>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Username</th>
+            <th>Email</th>
+            <th>Location</th>
+            <th>Faculty</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model) {
+            <tr>
+                <td>@item.Username</td>
+                <td>@item.Email</td>
+                <td>@item.Location</td>
+                <td>@(item.Faculty?.Name ?? "N/A")</td>
+            </tr>
+        }
+    </tbody>
+</table>
